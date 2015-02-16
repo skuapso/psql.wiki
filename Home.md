@@ -30,15 +30,15 @@ SQL-часть представляется не только как место 
 
 ### Объекты
 Это объекты, мониторинг которых осуществляется терминалами. Чаще всего - транспортные средства (ТС).
-- [objects.viewable](sql/objects/viewable) вспомогательное view объектов с [контролем доступа](sql/uac)
-- [objects.data](sql/objects/data) view объектов с использованием [контроля доступа](sql/uac)
-- [objects.groups](sql/objects/groups) view групп объектов с использованием [контроля доступа](sql/uac)
+- [objects.viewable](sql/objects/viewable) вспомогательное view объектов с [контролем доступа](sql-uac)
+- [objects.data](sql/objects/data) view объектов с использованием [контроля доступа](sql-uac)
+- [objects.groups](sql/objects/groups) view групп объектов с использованием [контроля доступа](sql-uac)
 - [objects._data](sql/objects/data) данные об объектах
 - [objects._groups](sql/objects/groups) данные о группах объектов
 - [objects.models](sql/objects/models) модели объектов
 - [objects.specializations](sql/objects/specializations) назначение объектов
 - [objects.tools](sql/objects/tools) инструменты объектов
-- [objects.sensors](sql/objects/sensors) - view установленных на объекте датчиков с [контролем доступа](sql/uac)
+- [objects.sensors](sql/objects/sensors) - view установленных на объекте датчиков с [контролем доступа](sql-uac)
 - [objects._sensors](sql/objects/sensors) - данные о датчиках объектов
 
 ### Датчики
