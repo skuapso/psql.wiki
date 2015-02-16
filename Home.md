@@ -20,7 +20,7 @@ SQL-часть представляется не только как место 
 - [data.packets](sql/data/packets) отдельные пакеты о событиях, выделены обязательные части
 
 ### Терминалы
-- [terminals.data](sql/terminals/data) view терминалов с использованием [контроля доступа пользователей](sql/uac)
+- [terminals.data](sql/terminals/data) view терминалов с использованием [контроля доступа пользователей](sql-uac)
 - [terminals._data](sql/terminals/data) данные о терминалах
 - [terminals.models](sql/terminals/models) описание моделей терминалов
 - [terminals.ports](sql/terminals/ports) описание портов терминалов (помодельно)
